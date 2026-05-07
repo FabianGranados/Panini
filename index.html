@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Moonkey — Estudio de diseño gráfico y UX/UI en Colombia. Sitios web que venden, marcas con alma y tráfico que convierte." />
+  <meta name="theme-color" content="#0b0b14" />
+  <title>Moonkey · Diseño, UX/UI y tráfico que convierte</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="nav" role="banner">
+    <a href="#top" class="brand" aria-label="Moonkey, inicio">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28">
+          <defs>
+            <radialGradient id="g" cx="35%" cy="35%" r="65%">
+              <stop offset="0" stop-color="#fff8d6"/>
+              <stop offset="1" stop-color="#f4c34a"/>
+            </radialGradient>
+          </defs>
+          <circle cx="16" cy="16" r="12" fill="url(#g)"/>
+          <circle cx="22" cy="13" r="10" fill="#0b0b14"/>
+        </svg>
+      </span>
+      <span class="brand-text">Moonkey<span class="dot">.</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#trabajo">Trabajo</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto" class="btn btn-ghost">Hablemos</a>
+    </nav>
+
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main">
+
+    <section id="top" class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse"></span> Estudio independiente · Bogotá / Medellín / remoto</p>
+          <h1 class="display">
+            Diseño que se ve bonito.
+            <em>Tráfico que paga la cuenta.</em>
+          </h1>
+          <p class="lead">
+            Soy <strong>Moonkey</strong>, diseñadora gráfica y traficante digital. Hago sitios web,
+            identidades y campañas que no solo lucen bien en el feed: <strong>convierten</strong>,
+            mueven plata y construyen marca de verdad. Sin humo, sin plantillas, sin <em>"voy ahí mismito"</em>.
+          </p>
+          <div class="hero-cta">
+            <a href="#contacto" class="btn btn-primary">Cotizar mi proyecto
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#trabajo" class="btn btn-link">Ver trabajos →</a>
+          </div>
+          <ul class="hero-stats" aria-label="Resultados">
+            <li><strong>+60</strong><span>marcas y sitios entregados</span></li>
+            <li><strong>4.2x</strong><span>ROAS promedio en campañas</span></li>
+            <li><strong>7 años</strong><span>diseñando para LATAM</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="moon">
+            <div class="crater c1"></div>
+            <div class="crater c2"></div>
+            <div class="crater c3"></div>
+          </div>
+          <div class="orbit"><span class="planet"></span></div>
+          <div class="card card-1">
+            <span class="card-tag">Landing</span>
+            <span class="card-num">+312%</span>
+            <span class="card-label">conversiones</span>
+          </div>
+          <div class="card card-2">
+            <span class="card-tag">Meta Ads</span>
+            <span class="card-num">$0.18</span>
+            <span class="card-label">CPC promedio</span>
+          </div>
+          <div class="card card-3">
+            <span class="card-tag">Branding</span>
+            <span class="card-num">9.7/10</span>
+            <span class="card-label">recordación</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Diseño Web</span><span>·</span>
+          <span>UX / UI</span><span>·</span>
+          <span>Branding</span><span>·</span>
+          <span>Meta Ads</span><span>·</span>
+          <span>Google Ads</span><span>·</span>
+          <span>Funnels</span><span>·</span>
+          <span>Email Marketing</span><span>·</span>
+          <span>SEO On-Page</span><span>·</span>
+          <span>Diseño Web</span><span>·</span>
+          <span>UX / UI</span><span>·</span>
+          <span>Branding</span><span>·</span>
+          <span>Meta Ads</span><span>·</span>
+          <span>Google Ads</span><span>·</span>
+          <span>Funnels</span><span>·</span>
+          <span>Email Marketing</span><span>·</span>
+          <span>SEO On-Page</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section">
+      <header class="section-head">
+        <p class="kicker">01 · Servicios</p>
+        <h2 class="display-2">Diseño, estrategia y pauta. Todo bajo un mismo techo.</h2>
+        <p class="section-sub">
+          No vendo "diseñitos". Vendo decisiones visuales y digitales que mueven la aguja
+          del negocio. Cada entregable tiene un porqué — y un KPI detrás.
+        </p>
+      </header>
+
+      <div class="services">
+        <article class="service">
+          <div class="service-num">01</div>
+          <h3>Diseño Web & Landing Pages</h3>
+          <p>
+            Sitios hechos a la medida en Webflow, Framer o WordPress. Rápidos, indexables,
+            con copy que vende y diseño que enamora desde el <em>scroll</em> uno.
+          </p>
+          <ul>
+            <li>Sitios institucionales y e-commerce</li>
+            <li>Landings para campañas de pauta</li>
+            <li>Optimización de velocidad y SEO técnico</li>
+          </ul>
+        </article>
+
+        <article class="service featured">
+          <div class="service-num">02</div>
+          <h3>UX / UI Design</h3>
+          <p>
+            Investigo, prototipo y diseño productos digitales que la gente entiende
+            <strong>sin manual</strong>. Wireframes, design system, pruebas con usuarios reales —
+            no con la sobrina del cliente.
+          </p>
+          <ul>
+            <li>Auditorías UX y heurísticas</li>
+            <li>Design systems en Figma</li>
+            <li>Prototipos navegables y testing</li>
+          </ul>
+          <span class="badge">Más solicitado</span>
+        </article>
+
+        <article class="service">
+          <div class="service-num">03</div>
+          <h3>Identidad de Marca</h3>
+          <p>
+            Logos que no se parecen al del competidor. Manuales que se usan.
+            Marcas con personalidad, tono de voz y un sistema visual que aguanta crecer.
+          </p>
+          <ul>
+            <li>Naming y plataforma de marca</li>
+            <li>Identidad visual completa</li>
+            <li>Brand book digital</li>
+          </ul>
+        </article>
+
+        <article class="service">
+          <div class="service-num">04</div>
+          <h3>Tráfico Pago (Ads)</h3>
+          <p>
+            Soy traficante digital certificada. Estructuro campañas en Meta y Google
+            con creatividades propias, públicos bien segmentados y un dashboard
+            donde la plata se ve, no se imagina.
+          </p>
+          <ul>
+            <li>Estrategia y estructura de campañas</li>
+            <li>Creatividades estáticas y video</li>
+            <li>Reportes semanales con plata clara</li>
+          </ul>
+        </article>
+
+        <article class="service">
+          <div class="service-num">05</div>
+          <h3>Funnels & Email</h3>
+          <p>
+            Embudos que no se rompen en el primer correo. Automatizaciones en
+            Mailchimp, Brevo o ActiveCampaign que recuperan carritos y nutren
+            leads sin sentirse spam.
+          </p>
+          <ul>
+            <li>Lead magnets y secuencias</li>
+            <li>Integración CRM</li>
+            <li>A/B testing continuo</li>
+          </ul>
+        </article>
+
+        <article class="service">
+          <div class="service-num">06</div>
+          <h3>Dirección Creativa</h3>
+          <p>
+            Para marcas que ya tienen equipo pero les falta criterio.
+            Lidero shoots, decido la dirección visual y mantengo a todo
+            el mundo remando hacia el mismo norte.
+          </p>
+          <ul>
+            <li>Art direction de campañas</li>
+            <li>Curaduría de contenido</li>
+            <li>Mentoría a equipos in-house</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="trabajo" class="section section-dark">
+      <header class="section-head">
+        <p class="kicker">02 · Trabajo seleccionado</p>
+        <h2 class="display-2">Proyectos donde el diseño hizo cuentas.</h2>
+        <p class="section-sub">
+          Una pequeña muestra. El resto se conversa con un café y un brief.
+        </p>
+      </header>
+
+      <div class="works">
+        <article class="work work-1">
+          <div class="work-art" aria-hidden="true">
+            <div class="art-shape s1"></div>
+            <div class="art-shape s2"></div>
+            <div class="art-text">CAFÉ <br/>HONDO</div>
+          </div>
+          <div class="work-meta">
+            <span class="tag">E-commerce · Branding</span>
+            <h3>Café Hondo</h3>
+            <p>
+              Rebranding completo y tienda Shopify para marca de café de especialidad
+              de Quindío. <strong>+218% en ventas online</strong> en los primeros 90 días.
+            </p>
+          </div>
+        </article>
+
+        <article class="work work-2">
+          <div class="work-art" aria-hidden="true">
+            <div class="art-grid"></div>
+            <div class="art-text alt">VITAL<br/>LAB</div>
+          </div>
+          <div class="work-meta">
+            <span class="tag">UX/UI · App móvil</span>
+            <h3>VitalLab</h3>
+            <p>
+              Diseño de app de telemedicina para clínica privada. Reducimos
+              el abandono del checkout en un <strong>41%</strong> tras tres rondas de testing.
+            </p>
+          </div>
+        </article>
+
+        <article class="work work-3">
+          <div class="work-art" aria-hidden="true">
+            <div class="art-blob"></div>
+            <div class="art-text">NIDO<br/>STUDIO</div>
+          </div>
+          <div class="work-meta">
+            <span class="tag">Web · Pauta</span>
+            <h3>Nido Studio</h3>
+            <p>
+              Sitio web + campaña de Meta Ads para arquitectos. ROAS de
+              <strong>5.8x</strong> y agenda llena para el siguiente trimestre.
+            </p>
+          </div>
+        </article>
+
+        <article class="work work-4">
+          <div class="work-art" aria-hidden="true">
+            <div class="art-stripes"></div>
+            <div class="art-text alt">RUTA<br/>78</div>
+          </div>
+          <div class="work-meta">
+            <span class="tag">Identidad · Editorial</span>
+            <h3>Ruta 78</h3>
+            <p>
+              Identidad y dirección de arte para revista cultural independiente.
+              Pasamos de 800 a <strong>14k suscriptores</strong> en un año.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="proceso" class="section">
+      <header class="section-head">
+        <p class="kicker">03 · Proceso</p>
+        <h2 class="display-2">Cómo trabajo (sin misterio ni "vibras").</h2>
+      </header>
+
+      <ol class="process">
+        <li>
+          <span class="step">01</span>
+          <h3>Descubrimiento</h3>
+          <p>Una llamada honesta, un brief que sirve y data del negocio. Si no entendemos el problema, no lo diseñamos.</p>
+        </li>
+        <li>
+          <span class="step">02</span>
+          <h3>Estrategia</h3>
+          <p>Definimos público, mensaje, métricas y roadmap. Aquí decidimos qué <em>sí</em> y qué <em>no</em> hacer.</p>
+        </li>
+        <li>
+          <span class="step">03</span>
+          <h3>Diseño</h3>
+          <p>Wireframes, dirección visual y prototipos. Iteramos en Figma con feedback claro, no en grupos de WhatsApp.</p>
+        </li>
+        <li>
+          <span class="step">04</span>
+          <h3>Implementación</h3>
+          <p>Desarrollo, integraciones y QA. Entrego con documentación para que el equipo no quede colgado.</p>
+        </li>
+        <li>
+          <span class="step">05</span>
+          <h3>Lanzamiento + Pauta</h3>
+          <p>Activamos campañas, monitoreamos KPIs y optimizamos semana a semana. Lo que no se mide, no se mejora.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="sobre-mi" class="section section-about">
+      <div class="about-grid">
+        <div class="about-photo" aria-hidden="true">
+          <div class="photo-frame">
+            <div class="photo-shape"></div>
+            <span class="signature">~ Moonkey</span>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="kicker">04 · Sobre mí</p>
+          <h2 class="display-2">Diseñadora colombiana, traficante de buenas ideas.</h2>
+          <p>
+            Llevo más de siete años haciendo que marcas de Colombia y de toda LATAM
+            se vean como lo que son: <strong>negocios serios con personalidad</strong>.
+            Estudié Diseño Gráfico, me formé en UX en Coursera y me certifiqué
+            como traficante digital porque entendí algo importante:
+            <em>un diseño bonito sin estrategia es un cuadro lindo en una pared vacía.</em>
+          </p>
+          <p>
+            Trabajo directo con quien decide. Sin intermediarios, sin <em>"déjeme consulto"</em>,
+            sin sorpresas en la factura. Cobro lo justo, entrego lo prometido y, cuando algo no
+            funciona, soy la primera en decirlo.
+          </p>
+          <ul class="about-tags">
+            <li>Figma</li>
+            <li>Webflow</li>
+            <li>Framer</li>
+            <li>Shopify</li>
+            <li>WordPress</li>
+            <li>Meta Ads</li>
+            <li>Google Ads</li>
+            <li>GA4</li>
+            <li>Hotjar</li>
+            <li>Notion</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cta">
+      <div class="cta-card">
+        <h2 class="display-2">¿Tienes un proyecto?<br/>Hablemos hoy, no la otra semana.</h2>
+        <p>
+          Cuéntame qué necesitas — un rebranding, un sitio nuevo, una campaña que
+          arrancó torcida — y te respondo en menos de 24 horas con un plan honesto.
+        </p>
+        <div class="cta-actions">
+          <a href="#contacto" class="btn btn-primary">Empezar conversación</a>
+          <a href="mailto:hola@moonkey.studio" class="btn btn-link">hola@moonkey.studio →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <p class="kicker">05 · Contacto</p>
+          <h2 class="display-2">Cuéntame de tu proyecto.</h2>
+          <p>
+            Diligencia el formulario y te escribo personalmente. Sin chatbots,
+            sin formularios de 30 campos, sin <em>"un asesor lo contactará"</em>.
+          </p>
+          <ul class="contact-list">
+            <li><span>Email</span> hola@moonkey.studio</li>
+            <li><span>WhatsApp</span> +57 300 000 0000</li>
+            <li><span>Instagram</span> @moonkey.studio</li>
+            <li><span>Behance</span> behance.net/moonkey</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" novalidate>
+          <label>
+            <span>¿Cómo te llamas?</span>
+            <input type="text" name="nombre" required placeholder="Tu nombre completo" />
+          </label>
+          <label>
+            <span>Tu correo</span>
+            <input type="email" name="email" required placeholder="ejemplo@correo.com" />
+          </label>
+          <label>
+            <span>¿Qué necesitas?</span>
+            <select name="servicio" required>
+              <option value="">Selecciona un servicio</option>
+              <option>Sitio web / Landing</option>
+              <option>UX/UI Design</option>
+              <option>Branding</option>
+              <option>Pauta digital</option>
+              <option>Otra cosa, te explico</option>
+            </select>
+          </label>
+          <label>
+            <span>Presupuesto estimado (COP)</span>
+            <select name="presupuesto">
+              <option value="">Selecciona un rango</option>
+              <option>Menos de $3M</option>
+              <option>$3M – $8M</option>
+              <option>$8M – $20M</option>
+              <option>Más de $20M</option>
+              <option>Aún no lo tengo claro</option>
+            </select>
+          </label>
+          <label class="full">
+            <span>Cuéntame el contexto</span>
+            <textarea name="mensaje" rows="5" placeholder="¿Qué problema quieres resolver? ¿Tienes referencias?"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Enviar mensaje
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-text">Moonkey<span class="dot">.</span></span>
+        <p>Diseño con criterio, tráfico con cabeza.</p>
+      </div>
+      <nav aria-label="Pie">
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajo">Trabajo</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Behance">Behance</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Moonkey Studio · Hecho en Colombia con café y disciplina.</span>
+      <span>v1.0 · Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
